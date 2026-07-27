@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi 👋, I'm Rudra Ashrith Narayana
 
-<!--
-**rudra-ashrith/rudra-ashrith** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year B.Tech student in Computer Science & Engineering (AI & ML)
 
-Here are some ideas to get you started:
+💻 Passionate about Java, Python, Machine Learning, and Backend Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+- 🤖 AI-Based Corruption Detection System
+- 🛒 E-Commerce Web Application using Java, JSP, Servlets & MySQL
+
+## 🛠 Skills
+
+- Java
+- Python
+- C
+- MySQL
+- Flask
+- Scikit-learn
+- Git & GitHub
+
+## 📫 Connect with me
+
+- LinkedIn: https://linkedin.com/in/rudra-ashrith-narayana
+- Email: ashrith.rudra@gmail.com
