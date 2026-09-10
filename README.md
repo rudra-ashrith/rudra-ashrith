@@ -8,7 +8,7 @@ I'm passionate about building real-world software and AI solutions using **Java*
 
 ## 🚀 Featured Projects
 
-### 🤖 AI-Based Corruption Detection System
+### 🤖 Corruption Detection System
 
 **Tech Stack:** Python, Flask, Scikit-learn, Random Forest, MySQL
 
