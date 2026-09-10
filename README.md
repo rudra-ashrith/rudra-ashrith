@@ -17,7 +17,7 @@ I'm passionate about building real-world software and AI solutions using **Java*
 * Designed a Flask dashboard for transaction monitoring and alerts.
 * Integrated MySQL for storing transaction and prediction data.
 
-🔗 Repository: https://github.com/rudra-ashrith/AI-Based-Corruption-detection-in-Government-Office
+🔗 Repository: https://github.com/rudra-ashrith/Corruption-detection-in-Government-Office
 
 ---
 
